@@ -1,0 +1,7 @@
+﻿services:
+  domain:
+    image: domain
+    build:
+      context: .
+      dockerfile: Dockerfile
+
